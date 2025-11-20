@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@theme {
+  --spacing-headerP: 50px; 
+    --color-headerbg: #FFF8F3;
+    --color-button:#FD6E0A;
+    --color-hdark:#474747;
+    --color-Bdark:#181818;
+    --color-ptext:#757575;
+   
+     --spacing-mContainer: 1140px; 
+      --font-open:"Open Sans", sans-serif; 
+        --shadow-3xl-mshadow: '0px 6px 50px 0px rgba(0, 0, 0, 0.06)'; 
+}
